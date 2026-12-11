@@ -7,3 +7,4 @@ March had the highest Total_Sales at 6537165, followed by January, February, and
 March accounted for 28.13% of Total_Sales.  
 Across all 4 Month, Total_Profit ranged from 159731 to 251230.  
 Grocery had the highest total Total_Profit at 349856, followed by Electronics, Furniture, and Clothing.  
+![Sales Dashboard](sales_data_dashboard.png)
